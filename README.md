@@ -2,7 +2,7 @@
  * @Author: zhuziyi
  * @Date: 2026-06-17 01:35:16
  * @LastEditors: zhuziyi/Venus
- * @LastEditTime: 2026-12-07 19:12:58
+ * @LastEditTime: 2026-12-07 19:16:56
  * @ModuleName:  
  * @Description:  
 -->
@@ -27,9 +27,9 @@
 | [/other/switch_network.sh](./other/switch_network.sh) |[脚本]一键切换网络   |
 | [/wechat-deleted-friends](./wechat-deleted-friends) |检测是否被微信好友删除的脚本（失效，不更新）|
 | [alfred-workflow](./alfred-workflow)|分享个人常用alfred工作流（不更新）|
-| [/static/AriaNg](./static/AriaNg) | Aria2 前端面板( GUI、WebUI ) |
+| [/dashboard/AriaNg](./static/AriaNg) | Aria2 前端面板( GUI、WebUI ) |
 | 静态工具页面 [/static](./static/) | 可能有点用的工具<br />- [自动生成二维码](./static/qcode-bookmark.html)<br />- [时间屏保](./static/time.html)<br />- [Linux命令](./static/linux.html)<br />- [微信 SDK](./static/wx-sdk.html)<br />- [Eruda](./static/console.html)<br /> |
-| DASHBOARD [/dashboard](./dashboard/) | 仪表盘 <br />- [AriaNg](./dashboard/AriaNg)<br />- [ibkr活动报表分析](./dashboard/ibkr)<br />- [metacubexd](./dashboard/metacubexd)<br />-[xd](./dashboard/xd)<br />-[zashboard](./dashboard/zashboard) |
+| dashboard [/dashboard](./dashboard/) | 仪表盘 <br />- [AriaNg](./dashboard/AriaNg)<br />- [ibkr活动报表分析](./dashboard/ibkr)<br />- [metacubexd](./dashboard/xd)<br />-[zashboard](./dashboard/zashboard) |
 
 > 做了一年的笔记，突然某一天消失了，由此放弃中国版 Evernote。
 
