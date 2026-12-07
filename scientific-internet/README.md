@@ -1,3 +1,11 @@
+<!--
+ * @Author: zhuziyi
+ * @Date: 2024-11-06 20:06:24
+ * @LastEditors: zhuziyi/Venus
+ * @LastEditTime: 2026-12-07 18:58:49
+ * @ModuleName:  
+ * @Description:  
+-->
 # 客户端关键词
 
 date: 2021-12-06 文章已过时，仅做存档
@@ -28,7 +36,3 @@ ClashX Pro 1.118.1.5 安装包 [传送门](https://t.me/NiNiShare/2184?comment=5
 ShadowsocksX-NG-R8 是 ShadowsocksX-NG 的变种，**但在 2018 年 10 月已停止更新**
 
 ShadowsocksX-NG 最新下载地址：[https://github.com/shadowsocks/ShadowsocksX-NG/releases](https://github.com/shadowsocks/ShadowsocksX-NG/releases)
-
-## 个人维护的 gfwlist 列表
-
-> <https://raw.githubusercontent.com/zhuziyi1989/tools/master/scientific-internet/gfwlist.txt>
