@@ -49,7 +49,7 @@ payload:
     - '+.fontfiles.googleapis.com'
     - '+.fonts.googleapis.com'
     - '+.google-analytics-cn.com'
-    - '+.google-analytics.com'
+    # - '+.google-analytics.com'
     - '+.googleadservices-cn.com'
     - '+.googleadservices.com'
     - '+.googleanalytics.com'
