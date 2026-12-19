@@ -21,6 +21,7 @@ payload:
     - DOMAIN-SUFFIX,longbridgeapp.com # longbridge
     - DOMAIN-SUFFIX,lbkrs.com # longbridge
     - DOMAIN-SUFFIX,lbctrl.com # longbridge
+    - DOMAIN-SUFFIX,wbrks.com # longbridge
     - DOMAIN-SUFFIX,execute-api.ap-east-1.amazonaws.com # longbridge
     # + 嘉信理财-直连
     - DOMAIN-SUFFIX,schwab.com
