@@ -13,3 +13,4 @@ payload:
     - '+.moomootrustee.com' # MOOMOO
     - '+.futuhk.com' # 富途牛牛-香港 主域
     # - '+.futustatic.com' # 富途牛牛 静态资源
+    - '+.macked.app' # macOS 软件
