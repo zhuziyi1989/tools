@@ -13,9 +13,9 @@ payload:
     - DOMAIN-SUFFIX,appleid.cdn-apple.com # Apple ID 登录服务
     - DOMAIN-SUFFIX,idmsa.apple.com # Apple ID 登录服务
     # + 盈透证券-直连
-    # - DOMAIN-SUFFIX,ibkr.com.cn # ibkr cn
-    # - DOMAIN-SUFFIX,api.ibkr.com # ibkr api（例如“余额”模块）
-    # - DOMAIN-SUFFIX,ibllc.com # ibkr （股票实时数据，自动分配机房，如 sdc1.ibllc.com 为新加坡机房）
+    - DOMAIN-SUFFIX,ibkr.com.cn # ibkr cn
+    - DOMAIN-SUFFIX,api.ibkr.com # ibkr api（例如“余额”模块）
+    - DOMAIN-SUFFIX,ibllc.com # ibkr （股票实时数据，自动分配机房，如 sdc1.ibllc.com 为新加坡机房）
     # + 长桥证券-直连
     - DOMAIN,longbridge.app.wbrks.com # longbridge
     - DOMAIN-SUFFIX,longbridgeapp.com # longbridge

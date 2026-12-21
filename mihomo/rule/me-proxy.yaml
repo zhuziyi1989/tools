@@ -4,8 +4,6 @@ payload:
     - 'translate.googleapis.com' # Google Chrome 翻译器服务
     - 'translate.google.com' # Google Chrome 翻译器服务
     - 'translate-pa.googleapis.com' # Google Chrome 翻译器服务
-    - '+.fox59.com'
-    - '+.bigme.pro'
     - '+.wccftech.com' # Wccftech，一家专注于电脑硬件、游戏、移动设备及科技行业新闻的知名媒体网站。
     - '+.futunn.com' # 富途牛牛 主域
     - '+.moomoo.com' #  # MOOMOO 主域
@@ -14,3 +12,5 @@ payload:
     - '+.futuhk.com' # 富途牛牛-香港 主域
     # - '+.futustatic.com' # 富途牛牛 静态资源
     - '+.macked.app' # macOS 软件
+    - '+.fox59.com'
+    - '+.bigme.pro'
